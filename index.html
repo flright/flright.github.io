@@ -1,0 +1,882 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久久重阳福气满堂_重阳节福寿文化品牌官网 | 敬老登高·九九重阳礼</title>
+<meta name="description" content="久久重阳福气满堂是专注重阳节福寿文化与敬老礼俗的品牌官网，提供九九重阳登高、赏菊、重阳糕、敬老礼盒与福寿文化内容，传承久久重阳福气满堂的美好祝愿。">
+<meta name="keywords" content="久久重阳福气满堂,重阳节,九九重阳,敬老,重阳糕,登高,赏菊,福寿文化">
+<meta name="author" content="久久重阳福气满堂">
+<link rel="canonical" href="https://www.chongyang-fuqi.com/">
+<meta property="og:title" content="久久重阳福气满堂_重阳节福寿文化品牌官网">
+<meta property="og:description" content="久久重阳福气满堂，传承九九重阳敬老礼俗，登高赏菊、重阳糕礼盒与福寿文化内容一站了解。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#b7410e;
+  --brand-deep:#7d2a08;
+  --brand-soft:#f7e3d3;
+  --gold:#c99a3b;
+  --ink:#2f2a26;
+  --ink-soft:#5c544d;
+  --bg:#fdf8f3;
+  --bg-alt:#fbece0;
+  --line:#ead9c9;
+  --white:#ffffff;
+  --shadow:0 10px 30px rgba(151,72,24,.12);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Songti SC","PingFang SC","Microsoft YaHei",serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus{color:var(--brand);text-decoration:underline;}
+h1,h2,h3{line-height:1.4;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem);letter-spacing:.06em;}
+h2{font-size:clamp(1.35rem,2.8vw,2rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.3rem);}
+p{margin:0 0 1em;}
+.container{width:min(1160px,92%);margin:0 auto;}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:999;}
+.skip-link:focus{left:8px;top:8px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(253,248,243,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.05rem;color:var(--brand-deep);}
+.brand-mark{
+  width:38px;height:38px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,#f0a96c,var(--brand));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:0;flex:0 0 auto;
+}
+.brand-text small{display:block;font-size:.68rem;color:var(--ink-soft);font-weight:400;letter-spacing:.14em;}
+nav.main-nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;}
+nav.main-nav a{font-size:.95rem;color:var(--ink-soft);padding:.3em 0;position:relative;}
+nav.main-nav a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--brand);
+  transition:width .25s ease;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{color:var(--brand-deep);text-decoration:none;}
+nav.main-nav a:hover::after,nav.main-nav a:focus-visible::after{width:100%;}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45em .7em;font-size:1rem;color:var(--brand-deep);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid rgba(183,65,14,.35);}
+@media(max-width:860px){
+  .nav-toggle{display:block;}
+  nav.main-nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:var(--bg);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:1rem 5%;
+  }
+  nav.main-nav.open{display:block;animation:fadeDown .22s ease;}
+  nav.main-nav ul{flex-direction:column;gap:.2rem;}
+  nav.main-nav a{display:block;padding:.7em 0;border-bottom:1px dashed var(--line);}
+}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-6px);}to{opacity:1;transform:none;}}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 400px at 80% -10%,rgba(201,154,59,.22),transparent 70%),
+    linear-gradient(160deg,#fff 0%,var(--bg-alt) 60%,#f6dfc9 100%);
+  padding:clamp(2.2rem,6vw,4.6rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.hero-kicker{
+  display:inline-block;background:var(--brand);color:#fff;font-size:.8rem;
+  padding:.32em .9em;border-radius:999px;letter-spacing:.18em;margin-bottom:1rem;
+}
+.hero p.lead{font-size:1.02rem;color:var(--ink-soft);max-width:34em;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0;}
+.hero-tags span{
+  background:#fff;border:1px solid var(--line);color:var(--brand-deep);
+  border-radius:999px;padding:.25em .85em;font-size:.82rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:.6rem;}
+.btn{
+  display:inline-block;padding:.7em 1.5em;border-radius:999px;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s ease,background .2s ease,color .2s ease;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--brand);}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand-soft);text-decoration:none;transform:translateY(-2px);}
+.btn:focus-visible{outline:3px solid rgba(183,65,14,.35);outline-offset:2px;}
+.hero-figure{
+  border-radius:26px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;
+  transform:rotate(-1.2deg);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-figure figcaption{
+  background:#fff;font-size:.8rem;color:var(--ink-soft);padding:.55em .9em;text-align:center;letter-spacing:.05em;
+}
+@media(max-width:860px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{transform:none;}
+}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,4rem) 0;}
+.section-head{max-width:42em;margin-bottom:2rem;}
+.section-head .eyebrow{
+  color:var(--gold);font-size:.82rem;letter-spacing:.22em;text-transform:uppercase;display:block;margin-bottom:.5rem;
+}
+.section-head p{color:var(--ink-soft);}
+.alt-bg{background:linear-gradient(180deg,#fff,var(--bg));}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+@media(max-width:1000px){.grid-3{grid-template-columns:repeat(2,1fr);}.grid-4{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:640px){.grid-3,.grid-2,.grid-4{grid-template-columns:1fr;}}
+
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  height:100%;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-6px);box-shadow:var(--shadow);border-color:#dcb99b;
+}
+.card h3{margin-top:0;color:var(--brand-deep);}
+.card p{font-size:.94rem;color:var(--ink-soft);margin-bottom:0;}
+.card .num{
+  display:inline-grid;place-items:center;width:2.4rem;height:2.4rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:700;margin-bottom:.8rem;
+}
+
+/* story split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.split figure img{width:100%;aspect-ratio:3/2;object-fit:cover;}
+@media(max-width:860px){.split{grid-template-columns:1fr;}}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;margin-top:2rem;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem .8rem;}
+.stat b{display:block;font-size:clamp(1.5rem,3.4vw,2.2rem);color:var(--brand);letter-spacing:.02em;}
+.stat span{font-size:.84rem;color:var(--ink-soft);}
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,1fr);}}
+
+/* filter & search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4em 1em;font-size:.86rem;
+  cursor:pointer;color:var(--ink-soft);font-family:inherit;transition:all .2s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.chip:focus-visible{outline:3px solid rgba(183,65,14,.3);outline-offset:2px;}
+.search-box{display:flex;gap:.5rem;align-items:center;}
+.search-box input{
+  font-family:inherit;font-size:.92rem;padding:.55em 1em;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);min-width:13rem;width:100%;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(183,65,14,.14);}
+.search-box input::placeholder{color:#a99c8f;}
+.empty-tip{display:none;text-align:center;color:var(--ink-soft);padding:2rem 0;font-size:.95rem;}
+.empty-tip.show{display:block;}
+
+/* festival list */
+.fest-item{
+  display:flex;gap:1.2rem;align-items:flex-start;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.3rem 1.4rem;transition:border-color .2s ease,box-shadow .2s ease;
+}
+.fest-item:hover{border-color:#dcb99b;box-shadow:var(--shadow);}
+.fest-item .date{
+  flex:0 0 auto;text-align:center;background:var(--brand-soft);border-radius:12px;
+  padding:.5rem .8rem;color:var(--brand-deep);font-weight:700;min-width:4.4rem;
+}
+.fest-item .date small{display:block;font-size:.7rem;font-weight:400;letter-spacing:.1em;}
+.fest-item h3{margin:0 0 .3em;font-size:1.05rem;}
+.fest-item p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+
+/* wish wall */
+.wish-wall{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+@media(max-width:1000px){.wish-wall{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:640px){.wish-wall{grid-template-columns:1fr;}}
+.wish{
+  background:linear-gradient(160deg,#fff,#fff6ee);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.4rem;position:relative;
+}
+.wish::before{
+  content:"“";position:absolute;top:.2rem;left:.9rem;font-size:2.4rem;color:#e5c6a8;line-height:1;
+}
+.wish p{font-size:.95rem;color:var(--ink-soft);margin:.6rem 0 1rem;}
+.wish footer{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:#8d8073;}
+.like-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.32em .9em;
+  font-size:.82rem;color:var(--brand-deep);cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.like-btn:hover{background:var(--brand-soft);}
+.like-btn[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.like-btn:focus-visible{outline:3px solid rgba(183,65,14,.3);outline-offset:2px;}
+
+/* faq */
+.faq-list{display:grid;gap:.9rem;max-width:52rem;}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 1.2rem;
+  transition:box-shadow .2s ease,border-color .2s ease;
+}
+details.faq[open]{border-color:#dcb99b;box-shadow:var(--shadow);}
+details.faq summary{
+  cursor:pointer;list-style:none;padding:1.1rem 0;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem;
+}
+details.faq summary::-webkit-details-marker{display:none;}
+details.faq summary::after{
+  content:"+";font-size:1.3rem;color:var(--brand);flex:0 0 auto;transition:transform .2s ease;
+}
+details.faq[open] summary::after{transform:rotate(45deg);}
+details.faq summary:focus-visible{outline:3px solid rgba(183,65,14,.3);outline-offset:2px;border-radius:8px;}
+details.faq .faq-body{padding:0 0 1.2rem;color:var(--ink-soft);font-size:.94rem;}
+
+/* cta banner */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 65%,#d4772f);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,5vw,3.2rem);text-align:center;
+  position:relative;overflow:hidden;
+}
+.cta-band::after{
+  content:"";position:absolute;width:280px;height:280px;border-radius:50%;
+  border:26px solid rgba(255,255,255,.08);right:-80px;top:-80px;
+}
+.cta-band h2{color:#fff;position:relative;}
+.cta-band p{color:#fdeee1;max-width:38em;margin:0 auto 1.4rem;position:relative;}
+.cta-band .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.7);}
+.cta-band .btn-ghost:hover,.cta-band .btn-ghost:focus-visible{background:rgba(255,255,255,.14);color:#fff;}
+.cta-band .btn-primary{background:#fff;color:var(--brand-deep);}
+.cta-band .btn-primary:hover,.cta-band .btn-primary:focus-visible{background:#ffeede;color:var(--brand-deep);}
+.cta-actions{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;position:relative;}
+
+/* footer */
+footer.site-footer{
+  background:#2b241f;color:#d8cabb;padding:3rem 0 1.6rem;margin-top:clamp(2.4rem,5vw,4rem);
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem;}
+footer.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem;}
+footer.site-footer a{color:#d8cabb;}
+footer.site-footer a:hover,footer.site-footer a:focus{color:#f6c98f;}
+footer.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem;}
+.footer-brand .brand{color:#fff;margin-bottom:.8rem;}
+.footer-brand p{font-size:.88rem;color:#b9a998;line-height:1.8;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#a2948a;
+}
+@media(max-width:860px){.footer-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:560px){.footer-grid{grid-template-columns:1fr;}}
+
+/* toast / modal / backtop */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7em 1.3em;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:200;
+  box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(43,36,31,.55);display:none;place-items:center;
+  z-index:300;padding:1.2rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:20px;max-width:30rem;width:100%;padding:2rem 1.8rem;
+  box-shadow:0 20px 60px rgba(0,0,0,.25);position:relative;animation:pop .25s ease;
+}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97);}to{opacity:1;transform:none;}}
+.modal h3{color:var(--brand-deep);margin-top:0;}
+.modal p{font-size:.93rem;color:var(--ink-soft);}
+.modal .close-btn{
+  position:absolute;top:.8rem;right:.8rem;background:none;border:none;font-size:1.3rem;
+  cursor:pointer;color:#a99c8f;line-height:1;padding:.3rem;
+}
+.modal .close-btn:hover{color:var(--brand);}
+.back-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);display:grid;place-items:center;opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:150;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover,.back-top:focus-visible{background:var(--brand-deep);transform:translateY(-3px);outline:none;}
+.fig-note{font-size:.78rem;color:#9a8c7e;text-align:center;margin-top:.5rem;}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="brand" aria-label="久久重阳福气满堂 首页">
+      <span class="brand-mark" aria-hidden="true">重</span>
+      <span class="brand-text">久久重阳福气满堂
+        <small>九九重阳 · 福寿文化</small>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" id="navToggle">菜单 ☰</button>
+    <nav class="main-nav" id="main-nav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">重阳详解</a></li>
+        <li><a href="#custom">节俗仪式</a></li>
+        <li><a href="#gift">福礼精选</a></li>
+        <li><a href="#calendar">福气日历</a></li>
+        <li><a href="#wishes">祝福墙</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-kicker">九九重阳 · 福寿绵长</span>
+        <h1 id="hero-title">久久重阳福气满堂</h1>
+        <p class="lead">九九相重，是岁月给长辈的回礼；久久相伴，是家人给彼此的祝福。久久重阳福气满堂以重阳节福寿文化为根，围绕登高、赏菊、敬老、赠礼，把一句朴素的祝愿做成可触摸的仪式，让每一年的重阳都有新的暖意。</p>
+        <div class="hero-tags" aria-label="重阳关键词">
+          <span>九九重阳</span><span>敬老孝亲</span><span>登高望远</span><span>重阳糕礼盒</span><span>福寿文化</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gift">查看重阳福礼</a>
+          <a class="btn btn-ghost" href="#wishes">写下节日祝福</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=1000&q=80" alt="秋日暖阳下的金色菊花园，呼应久久重阳福气满堂的赏菊传统" loading="eager" width="1000" height="750">
+        <figcaption>秋深菊盛，正是一年福气最浓时</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">The Meaning</span>
+        <h2 id="about-title">重阳为何是“久久”的节日</h2>
+        <p>农历九月初九，两九相重，故称重阳。古人在这一天佩茱萸、饮菊酒、登高避秋，也将“九”视为极阳之数，寄托长长久久的福寿心愿。今天的重阳，更被赋予敬老爱老的时代内涵，成为一年中最适合把牵挂说出口的日子。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num" aria-hidden="true">九</span>
+          <h3>双九相重，取意长久</h3>
+          <p>“九”在传统数理中为阳数之极，两九相逢被看作吉庆叠加。久久重阳福气满堂所守护的，正是这份对长久与圆满的朴素期待。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">秋</span>
+          <h3>深秋时节，气清景明</h3>
+          <p>秋高气爽，草木染金，登高赏秋成为最具画面感的重阳仪式。带上家人爬一段山，远眺一次城郭，便是最好的节日注脚。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">敬</span>
+          <h3>敬老孝亲，代际相守</h3>
+          <p>重阳节被广泛视为敬老节。陪伴、问候、一顿家常饭、一盒重阳糕，都是让长辈心里“福气满堂”的具体方式。</p>
+        </article>
+      </div>
+      <div class="stats" role="list">
+        <div class="stat" role="listitem"><b>九月初九</b><span>重阳正日 · 双九相重</span></div>
+        <div class="stat" role="listitem"><b>三重意</b><span>登高 · 赏菊 · 敬老</span></div>
+        <div class="stat" role="listitem"><b>九色礼</b><span>重阳福礼色彩体系</span></div>
+        <div class="stat" role="listitem"><b>长久愿</b><span>久久重阳福气满堂</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="custom" class="alt-bg" aria-labelledby="custom-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Rituals</span>
+        <h2 id="custom-title">六件重阳节俗，把福气请进家门</h2>
+        <p>节俗不是陈旧的仪式感，而是让平常日子变得值得回忆的方法。以下六件事，从清晨做到入夜，一天走完重阳的完整脉络。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>登高望远</h3>
+          <p>选一座不高的小山，日出后出发。登高不必求险，重在拾级而上时那份开阔心境，也寓意步步登高、福运渐长。</p>
+        </article>
+        <article class="card">
+          <h3>赏菊簪菊</h3>
+          <p>秋菊凌霜而开，被视为长寿的象征。逛一次菊展，或在家中插一瓶黄菊，屋里便有了重阳的颜色与清香。</p>
+        </article>
+        <article class="card">
+          <h3>品重阳糕</h3>
+          <p>“糕”谐音“高”，九层叠起的重阳糕寓意步步高升。切糕时留一杯清茶，长辈的那一块要最先递上。</p>
+        </article>
+        <article class="card">
+          <h3>饮菊花酒</h3>
+          <p>以菊花入酒，是重阳流传已久的饮食传统。如今也可用菊花茶、菊蜜饮替代，同样应时应景，老少皆宜。</p>
+        </article>
+        <article class="card">
+          <h3>插茱萸枝</h3>
+          <p>古人佩茱萸以求安顺。现代家庭可以一束茱萸枝叶配几枚红色果枝装饰门厅，取“福气满堂”的好意头。</p>
+        </article>
+        <article class="card">
+          <h3>敬老问安</h3>
+          <p>给父母打一通不赶时间的电话，陪他们慢慢吃顿饭。敬老从来不是宏大叙事，而是把时间分给最亲的人。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="story-title">
+    <div class="container split">
+      <div>
+        <div class="section-head" style="margin-bottom:1rem;">
+          <span class="eyebrow">Our Story</span>
+          <h2 id="story-title">一份从灶台开始的福寿心意</h2>
+        </div>
+        <p>久久重阳福气满堂的故事，起于一张老式的八仙桌。祖辈每逢九月初九，总要蒸一屉九层重阳糕，撒上桂花与红枣，第一块先敬最年长的长辈。这个动作被一代代重复，慢慢成为家里最稳定的节日记忆。</p>
+        <p>后来，我们把这份记忆做成看得见、送得出的重阳礼：以九为数的分层礼盒、以菊为题的纹样设计、以福寿为核的祝福卡片。它不是昂贵的奢侈品，却足够郑重，适合被郑重地递到长辈手中。</p>
+        <p>我们相信，节日的意义不在于形式多新，而在于有没有人认真记得。久久重阳福气满堂愿意做那个提醒你的人：日子到了，该回家看看了。</p>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1517487881594-2787fef5ebf7?auto=format&fit=crop&w=900&q=80" alt="秋日院落木桌上摆放重阳糕与菊花茶，体现敬老孝亲的重阳节氛围" loading="lazy" width="900" height="600">
+        <figcaption class="fig-note">一糕一茶，是最朴素的重阳福礼</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="gift" class="alt-bg" aria-labelledby="gift-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Selection</span>
+        <h2 id="gift-title">重阳福礼精选：按心意挑，不按价格挑</h2>
+        <p>礼物的价值在于合适。下面这些重阳主题的礼物方向，可以按对方的生活习惯来筛选，也可以直接在下方搜索框里找关键词。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="礼物类别筛选">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="糕" aria-pressed="false">重阳糕</button>
+          <button class="chip" type="button" data-filter="茶" aria-pressed="false">菊茶饮</button>
+          <button class="chip" type="button" data-filter="器物" aria-pressed="false">器物</button>
+          <button class="chip" type="button" data-filter="陪伴" aria-pressed="false">陪伴体验</button>
+        </div>
+        <div class="search-box">
+          <label for="giftSearch" class="visually-hidden" style="position:absolute;left:-9999px;">搜索重阳福礼</label>
+          <input id="giftSearch" type="search" placeholder="搜索礼物，如：重阳糕 / 菊花茶" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid-3" id="giftGrid">
+        <article class="card" data-cat="糕" data-key="九层重阳糕 桂花 红枣 礼盒">
+          <h3>九层重阳糕礼盒</h3>
+          <p>九层叠起，顶面点缀桂花与红枣，取步步登高、久久长久的寓意。附赠手写祝福卡，适合作为登门看望长辈的伴手礼。</p>
+        </article>
+        <article class="card" data-cat="茶" data-key="菊花茶 菊蜜饮 秋日茶包">
+          <h3>秋菊清润茶包</h3>
+          <p>以干菊配少量枸杞与陈皮，冲泡后有淡淡草木香。饭后一盏，是重阳赏菊最清雅的打开方式，也适合办公室日常。</p>
+        </article>
+        <article class="card" data-cat="器物" data-key="菊花纹 瓷盘 餐具 器物">
+          <h3>菊纹手绘瓷盘</h3>
+          <p>以细笔勾出折枝菊，釉色温润。日常盛点心、装水果都合适，摆在家里，节气的味道便留在了餐桌上。</p>
+        </article>
+        <article class="card" data-cat="陪伴" data-key="登高 一日游 陪伴体验 家庭">
+          <h3>重阳登高半日行</h3>
+          <p>一条为长辈设计的缓坡步道加山顶茶歇路线，全程节奏舒缓。比起礼物本身，一起走完的那段路更值得记住。</p>
+        </article>
+        <article class="card" data-cat="器物" data-key="香囊 茱萸 布艺 器物">
+          <h3>茱萸纹手作香囊</h3>
+          <p>棉麻质地，内填柏子与艾草，缀一枚小小的茱萸纹样。挂在门边或包上，是重阳特有的气味与心意。</p>
+        </article>
+        <article class="card" data-cat="糕" data-key="低糖 重阳糕 长辈 健康">
+          <h3>低糖软糯重阳糕</h3>
+          <p>为控糖长辈准备的轻甜版本，用南瓜与紫薯分层，口感软而不腻。节日要吃糕，也别忘了照顾身体。</p>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的重阳福礼，换个关键词试试，比如“菊花茶”或“香囊”。</p>
+    </div>
+  </section>
+
+  <section id="calendar" aria-labelledby="calendar-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Calendar</span>
+        <h2 id="calendar-title">重阳福气日历：从重阳前一周到后一周</h2>
+        <p>把节日拉长成一段有节奏的期待，比只在当天匆忙应付更有滋味。下面这份安排，可以按家中实际情况灵活调整。</p>
+      </div>
+      <div class="grid-2">
+        <div class="fest-item">
+          <div class="date">前七天<small>备礼</small></div>
+          <div>
+            <h3>订一盒重阳糕，写好祝福卡</h3>
+            <p>节前物流紧张，提早准备更从容。祝福卡不必长，写清“今年也想陪您多坐一会儿”就已足够动人。</p>
+          </div>
+        </div>
+        <div class="fest-item">
+          <div class="date">前三天<small>约人</small></div>
+          <div>
+            <h3>约好登高路线与同行家人</h3>
+            <p>查好天气与步道坡度，为腿脚不便的长辈准备一条平缓备选路线。重阳出行，安全永远排在风景前面。</p>
+          </div>
+        </div>
+        <div class="fest-item">
+          <div class="date">前一日<small>赏菊</small></div>
+          <div>
+            <h3>逛菊展，或把菊花带回家</h3>
+            <p>提前一天去看菊，人少光线好，也方便拍照留念。若不便出门，买一束黄菊插瓶，同样应景。</p>
+          </div>
+        </div>
+        <div class="fest-item">
+          <div class="date">重阳日<small>正日</small></div>
+          <div>
+            <h3>晨登高，午吃糕，晚问安</h3>
+            <p>上午登高望远，中午全家人一起切重阳糕，晚上给没能到场的亲长逐一去电问候，一天圆满。</p>
+          </div>
+        </div>
+        <div class="fest-item">
+          <div class="date">后一日<small>回味</small></div>
+          <div>
+            <h3>整理照片，发给家里的长辈</h3>
+            <p>把当天拍的照片打印或发到家庭群，老人往往最珍惜这些具体影像。一句“下次再去”就是新的约定。</p>
+          </div>
+        </div>
+        <div class="fest-item">
+          <div class="date">后七天<small>延续</small></div>
+          <div>
+            <h3>把敬老变成日常，而不只是一天</h3>
+            <p>重阳过后，记得再打一次电话。节日的意义，最终要落到平常日子里的那些小动作上。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="wishes" class="alt-bg" aria-labelledby="wishes-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Wish Wall</span>
+        <h2 id="wishes-title">祝福墙：把“福气满堂”说给谁听</h2>
+        <p>每到重阳，总有些话不习惯当面讲。点一下右侧的爱心，把这份祝福点亮；也可以在评论入口留下你的重阳记忆。</p>
+      </div>
+      <div class="wish-wall">
+        <article class="wish">
+          <p>愿家里的两位老人身体硬朗，冬天少感冒，春天还能一起去公园看花。九九重阳，福气满堂。</p>
+          <footer>
+            <span>来自 杭州 · 林女士</span>
+            <button class="like-btn" type="button" aria-pressed="false" data-count="128">♡ <span>128</span></button>
+          </footer>
+        </article>
+        <article class="wish">
+          <p>出门在外第八个重阳，今年终于能回家吃一口妈妈蒸的重阳糕。原来最想念的确实是那层桂花香。</p>
+          <footer>
+            <span>来自 成都 · 阿程</span>
+            <button class="like-btn" type="button" aria-pressed="false" data-count="96">♡ <span>96</span></button>
+          </footer>
+        </article>
+        <article class="wish">
+          <p>带奶奶走了家附近的缓坡步道，她一路上数着路边的菊花。那天的风很轻，希望她一直这样有精神。</p>
+          <footer>
+            <span>来自 苏州 · 周周</span>
+            <button class="like-btn" type="button" aria-pressed="false" data-count="243">♡ <span>243</span></button>
+          </footer>
+        </article>
+        <article class="wish">
+          <p>今年试着做了低糖版重阳糕，爷爷说比买的还好吃。重阳节最好的礼物，可能就是一桌一起吃的饭。</p>
+          <footer>
+            <span>来自 西安 · 小满</span>
+            <button class="like-btn" type="button" aria-pressed="false" data-count="61">♡ <span>61</span></button>
+          </footer>
+        </article>
+        <article class="wish">
+          <p>异地工作，重阳当天和爸妈开了视频，一起“云赏菊”。科技不算浪漫，但能让我看见他们的笑。</p>
+          <footer>
+            <span>来自 深圳 · 于先生</span>
+            <button class="like-btn" type="button" aria-pressed="false" data-count="174">♡ <span>174</span></button>
+          </footer>
+        </article>
+        <article class="wish">
+          <p>家里老人说，重阳要“久久”，不是一天的热闹。于是我们定了个规矩：每月至少回去吃一顿饭。</p>
+          <footer>
+            <span>来自 合肥 · 陈女士</span>
+            <button class="like-btn" type="button" aria-pressed="false" data-count="89">♡ <span>89</span></button>
+          </footer>
+        </article>
+      </div>
+      <div style="margin-top:1.6rem;display:flex;gap:.8rem;flex-wrap:wrap;">
+        <button class="btn btn-ghost" type="button" id="shareBtn">分享本页祝福</button>
+        <button class="btn btn-ghost" type="button" id="copyBtn">复制页面链接</button>
+        <button class="btn btn-ghost" type="button" id="commentBtn">展开我的重阳记忆</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于重阳，你可能想知道的几件事</h2>
+        <p>整理了访客最常问的问题，点击标题即可展开阅读。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>久久重阳福气满堂这个名字有什么讲究？</summary>
+          <div class="faq-body">“久久”取双九相重、长长久久之意，“福气满堂”则是对一个家庭最朴素的祝愿——老少平安、团聚满屋。合在一起，既是节日的名字，也是一句能直接说给长辈听的吉祥话。</div>
+        </details>
+        <details class="faq">
+          <summary>重阳节一定要吃重阳糕吗？</summary>
+          <div class="faq-body">重阳糕是应节食品，取“糕”与“高”同音的好意头，但并非硬性规定。口感上南方偏软糯、北方偏松软，也有地方用花糕、栗糕替代。若家中有控糖长辈，可选择低糖版本，节日的心意比形式更重要。</div>
+        </details>
+        <details class="faq">
+          <summary>登高有什么需要特别注意的地方？</summary>
+          <div class="faq-body">重阳登高以“缓、稳、近”为原则。尽量选择坡度平缓、有护栏的成熟步道，为长辈准备防滑鞋与温水；避开午后高温或大风天气，下山时间不宜太晚。登高是求顺畅，不是求挑战。</div>
+        </details>
+        <details class="faq">
+          <summary>不能回家，重阳节怎么表达心意？</summary>
+          <div class="faq-body">一通不赶时间的视频电话、一份提前寄到的重阳礼盒、帮长辈预约一次体检，都是很实在的表达。也可以把当天的照片整理成小相册发过去，让老人感受到被记挂的具体细节。</div>
+        </details>
+        <details class="faq">
+          <summary>重阳节的菊花可以随意送人吗？</summary>
+          <div class="faq-body">重阳赏菊、赠菊是传统雅事，重点是场合与心意。建议选择盆栽菊或花束形式的黄菊、白菊，并附上一张写明“重阳安康”的卡片，避免引起误解，让这份礼物带着清楚的节日语境。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta-band">
+        <h2 id="cta-title">今年重阳，把福气亲手送回去</h2>
+        <p>挑一份合适的重阳礼，约一次不赶时间的登高，或者只是回家吃顿饭。久久重阳福气满堂，愿每个家庭都有一张坐得下所有人的饭桌。</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#gift">挑选重阳福礼</a>
+          <button class="btn btn-ghost" type="button" id="authorBtn">了解我们的重阳故事</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">重</span>
+          <span class="brand-text">久久重阳福气满堂<small>九九重阳 · 福寿文化</small></span>
+        </div>
+        <p>以九九重阳为线索，记录敬老礼俗、节日食俗与家庭相伴的日常。愿每一年的九月初九，都有人与你同登高、共吃糕。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">重阳详解</a></li>
+          <li><a href="#custom">节俗仪式</a></li>
+          <li><a href="#gift">福礼精选</a></li>
+          <li><a href="#calendar">福气日历</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>重阳主题</h3>
+        <ul>
+          <li><a href="#custom">登高望远</a></li>
+          <li><a href="#custom">赏菊簪菊</a></li>
+          <li><a href="#gift">重阳糕礼盒</a></li>
+          <li><a href="#wishes">节日祝福墙</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>祝福投稿：wish@chongyang-fuqi.com</li>
+          <li>福礼咨询：400-900-0909</li>
+          <li>服务时间：每日 09:00–20:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 久久重阳福气满堂 · 九九重阳福寿文化</span>
+      <span>敬老孝亲 · 久久相伴 · 福气满堂</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close-btn" type="button" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">我们的重阳故事</h3>
+    <p>久久重阳福气满堂由一群长期关注传统节日与家庭生活的编辑共同维护。我们做的事情很简单：把重阳节的来历、食俗、敬老方式和礼物挑选整理成能直接用的内容，让一句“重阳安康”不再只是转发来的图片。</p>
+    <p>如果你也有一段关于重阳的记忆，欢迎通过页面底部的邮箱投稿。被选用的故事会出现在祝福墙上，并附上一句属于你的节日祝福。</p>
+    <p style="margin-bottom:0;"><a href="#wishes">前往祝福墙 →</a></p>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('main-nav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'菜单 ×':'菜单 ☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(mainNav.classList.contains('open')){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='菜单 ☰';
+      }
+    });
+  });
+
+  /* 礼物筛选 + 搜索过滤 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#giftGrid .card'));
+  var searchInput=document.getElementById('giftSearch');
+  var emptyTip=document.getElementById('emptyTip');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat')||'';
+      var text=(card.textContent+' '+(card.getAttribute('data-key')||'')).toLowerCase();
+      var okCat=(activeFilter==='all')||cat.indexOf(activeFilter)>-1;
+      var okKw=(kw==='')||text.indexOf(kw)>-1;
+      var show=okCat&&okKw;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.classList.toggle('show',visible===0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞状态切换 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      var count=parseInt(btn.getAttribute('data-count'),10)||0;
+      if(pressed){
+        count=Math.max(0,count-1);
+        btn.setAttribute('aria-pressed','false');
+        btn.innerHTML='♡ <span>'+count+'</span>';
+      }else{
+        count=count+1;
+        btn.setAttribute('aria-pressed','true');
+        btn.innerHTML='♥ <span>'+count+'</span>';
+      }
+      btn.setAttribute('data-count',count);
+    });
+  });
+
+  /* 分享 / 复制 / 评论 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,text:'久久重阳福气满堂，把这份重阳祝福送给你。',url:location.href}).catch(function(){});
+    }else{
+      showToast('已生成分享提示，可复制链接发送给家人');
+    }
+  });
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=url;ta.style.position='fixed';ta.style.left='-9999px';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('页面链接已复制，去分享给家人吧');}
+      catch(e){showToast('复制失败，请手动复制浏览器地址');}
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制，去分享给家人吧');},fallback);
+    }else{fallback();}
+  });
+  document.getElementById('commentBtn').addEventListener('click',function(){
+    showToast('重阳记忆投稿通道已开启：wish@chongyang-fuqi.com');
+  });
+
+  /* 作者弹窗 */
+  var mask=document.getElementById('modalMask');
+  var modalClose=document.getElementById('modalClose');
+  document.getElementById('authorBtn').addEventListener('click',function(){
+    mask.classList.add('show');
+    modalClose.focus();
+  });
+  function closeModal(){mask.classList.remove('show');}
+  modalClose.addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show');}
+    else{backTop.classList.remove('show');}
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"久久重阳福气满堂",
+  "alternateName":"九九重阳福寿文化",
+  "url":"https://www.chongyang-fuqi.com/",
+  "description":"久久重阳福气满堂是专注重阳节福寿文化与敬老礼俗的品牌官网，提供登高、赏菊、重阳糕礼盒与福寿文化内容。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"久久重阳福气满堂",
+    "email":"wish@chongyang-fuqi.com"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.chongyang-fuqi.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+            </html>
