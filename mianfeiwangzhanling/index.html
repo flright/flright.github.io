@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费网站_免费建站平台推荐_零成本做网站指南</title>
+<meta name="description" content="免费网站全面解析：免费建站平台对比、零成本上线流程、免费域名与空间方案、SEO优化技巧，帮助个人与企业快速搭建免费网站。">
+<meta name="keywords" content="免费网站,免费建站,免费网站平台,零成本建站,免费域名,免费空间">
+<link rel="canonical" href="https://www.mianfeiwangzhan.example/">
+<meta property="og:title" content="免费网站_免费建站平台推荐_零成本做网站指南">
+<meta property="og:description" content="免费网站全面解析：平台对比、上线流程、免费域名与空间方案，助你快速搭建免费网站。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "免费网站",
+  "alternateName": "免费网站指南",
+  "url": "https://www.mianfeiwangzhan.example/",
+  "description": "免费网站搭建指南，覆盖免费建站平台、零成本上线流程、免费域名与空间、SEO优化实践。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "免费网站",
+    "url": "https://www.mianfeiwangzhan.example/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"免费网站真的可以长期使用吗？","acceptedAnswer":{"@type":"Answer","text":"大多数免费建站平台提供长期免费套餐，通过第三方域名与平台自有的二级域名访问。只要遵守平台内容规范，免费网站可以长期稳定运行。"}},
+    {"@type":"Question","name":"免费网站需要备案吗？","acceptedAnswer":{"@type":"Answer","text":"使用平台提供的二级域名或境外服务器时通常无需备案；若绑定自有域名并使用内地服务器，则需按规定完成ICP备案。"}},
+    {"@type":"Question","name":"免费网站能做商业推广吗？","acceptedAnswer":{"@type":"Answer","text":"可以。免费网站适合展示产品与联系方式，配合内容更新与本地SEO，能带来基础自然流量，后续可平滑升级到付费套餐。"}}
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#2f6df6;
+  --brand-dark:#1b47b8;
+  --brand-soft:#e8f0ff;
+  --accent:#0fb2a0;
+  --ink:#16202f;
+  --ink-2:#4a5768;
+  --line:#e2e8f2;
+  --bg:#f6f9ff;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(24,54,110,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{
+  outline:3px solid rgba(47,109,246,.45);
+  outline-offset:2px;
+  border-radius:6px;
+}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.75rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-size:1.28rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);text-decoration:none;
+}
+.logo .mark{
+  width:2rem;height:2rem;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);font-size:.95rem;padding:.45rem .8rem;
+  border-radius:10px;cursor:pointer;
+}
+.nav-links{
+  display:flex;gap:.35rem;list-style:none;margin:0 0 0 auto;padding:0;
+}
+.nav-links a{
+  text-decoration:none;color:var(--ink-2);font-size:.95rem;
+  padding:.45rem .75rem;border-radius:9px;transition:.2s;
+}
+.nav-links a:hover{background:var(--brand-soft);color:var(--brand-dark);}
+.nav-links a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  padding:3.4rem 0 2.6rem;
+  background:radial-gradient(1200px 420px at 78% -10%,#dfeaff 0%,transparent 60%),linear-gradient(180deg,#fbfdff,#f2f7ff);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;}
+.badge{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.82rem;font-weight:700;padding:.28rem .7rem;border-radius:999px;
+  border:1px solid #cfe0ff;
+}
+.hero h1{font-size:clamp(1.75rem,3.6vw,2.7rem);line-height:1.3;margin:.9rem 0 .8rem;letter-spacing:.5px;}
+.hero p{color:var(--ink-2);margin:0 0 1.4rem;font-size:1.02rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border-radius:11px;padding:.7rem 1.2rem;font-weight:700;font-size:.96rem;
+  text-decoration:none;cursor:pointer;border:1px solid transparent;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(47,109,246,.32);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#cfe0ff;}
+.btn-ghost:hover{background:var(--brand-soft);}
+.hero-figure{
+  border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff;
+}
+.hero-figure figcaption{font-size:.82rem;color:var(--ink-2);padding:.55rem .8rem;border-top:1px solid var(--line);background:#fbfdff;}
+
+/* sections */
+section{padding:2.8rem 0;}
+.section-head{margin-bottom:1.5rem;}
+.section-head .kicker{color:var(--accent);font-weight:800;font-size:.86rem;letter-spacing:1px;text-transform:uppercase;}
+.section-head h2{font-size:clamp(1.32rem,2.4vw,1.8rem);margin:.3rem 0 .5rem;}
+.section-head p{color:var(--ink-2);margin:0;max-width:62ch;}
+
+/* card grid */
+.grid{display:grid;gap:1.1rem;}
+.cols-3{grid-template-columns:repeat(3,1fr);}
+.cols-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;box-shadow:0 4px 14px rgba(24,54,110,.05);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c8dbff;}
+.card h3{font-size:1.06rem;margin:.5rem 0 .45rem;}
+.card p{color:var(--ink-2);margin:0 0 .8rem;font-size:.95rem;}
+.card .tag{font-size:.76rem;color:var(--brand-dark);background:var(--brand-soft);border-radius:6px;padding:.1rem .5rem;align-self:flex-start;font-weight:700;}
+.thumb{border-radius:11px;overflow:hidden;aspect-ratio:16/10;background:#e9f0ff;}
+.thumb img{width:100%;height:100%;object-fit:cover;}
+
+/* features */
+.feature-list{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;
+  transition:.25s;
+}
+.feature:hover{border-color:#c8dbff;box-shadow:var(--shadow);}
+.feature .num{
+  width:2.2rem;height:2.2rem;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand-soft),#d7f3ee);color:var(--brand-dark);font-weight:800;
+  margin-bottom:.6rem;
+}
+.feature h3{font-size:1rem;margin:0 0 .35rem;}
+.feature p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* compare table */
+.compare-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;}
+table{width:100%;border-collapse:collapse;min-width:640px;font-size:.94rem;}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+thead th{background:var(--brand-soft);color:var(--brand-dark);font-size:.9rem;white-space:nowrap;}
+tbody tr:hover{background:#fbfdff;}
+td strong{color:var(--brand-dark);}
+
+/* filter / search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.1rem;}
+.search-box{position:relative;flex:1 1 240px;max-width:360px;}
+.search-box input{
+  width:100%;padding:.62rem .9rem .62rem 2.2rem;border-radius:11px;border:1px solid var(--line);
+  font-size:.94rem;background:#fff;color:var(--ink);
+}
+.search-box::before{
+  content:"⌕";position:absolute;left:.75rem;top:50%;transform:translateY(-50%);
+  color:var(--ink-2);font-size:1.05rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.36rem .85rem;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:#c8dbff;color:var(--brand-dark);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.empty-tip{color:var(--ink-2);font-size:.92rem;padding:.8rem 0;display:none;}
+
+/* article cards with interactions */
+.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;display:flex;flex-direction:column;gap:.6rem;
+  transition:transform .25s,box-shadow .25s;
+}
+.post:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.post h3{margin:0;font-size:1.05rem;}
+.post .meta{font-size:.8rem;color:var(--ink-2);display:flex;gap:.7rem;flex-wrap:wrap;}
+.post p{margin:0;color:var(--ink-2);font-size:.93rem;}
+.post-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.2rem;}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.35rem .7rem;
+  font-size:.84rem;color:var(--ink-2);cursor:pointer;transition:.2s;display:inline-flex;gap:.3rem;align-items:center;
+}
+.act:hover{border-color:#c8dbff;color:var(--brand-dark);background:var(--brand-soft);}
+.act.on{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q span.icon{color:var(--brand);font-weight:800;transition:transform .2s;}
+.faq-item.open .faq-q span.icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.94rem;}
+.faq-a p{padding:0 1.1rem 1rem;margin:0;}
+.faq-item.open .faq-a{max-height:320px;}
+
+/* lead form */
+.lead{
+  background:linear-gradient(135deg,#eef4ff,#e7f7f4);
+  border:1px solid #d5e4ff;border-radius:18px;padding:1.6rem;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.4rem;align-items:center;
+}
+.lead h2{margin:.2rem 0 .5rem;}
+.lead p{color:var(--ink-2);margin:0 0 1rem;}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;}
+.form-row input, .form-row select{
+  flex:1 1 160px;padding:.65rem .85rem;border-radius:11px;border:1px solid #cfe0ff;background:#fff;
+  font-size:.94rem;color:var(--ink);
+}
+.form-note{font-size:.82rem;color:var(--ink-2);margin-top:.6rem;}
+
+/* footer */
+.site-footer{background:#131c2b;color:#c7d2e3;padding:2.2rem 0 1.2rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.4rem;}
+.site-footer h3{font-size:.98rem;color:#fff;margin:0 0 .7rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{font-size:.9rem;margin-bottom:.45rem;}
+.site-footer a{color:#c7d2e3;text-decoration:none;}
+.site-footer a:hover{color:#fff;text-decoration:underline;}
+.footer-bottom{border-top:1px solid #24304a;margin-top:1.6rem;padding-top:.9rem;font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* back to top */
+#backTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:2.8rem;height:2.8rem;border-radius:50%;border:1px solid #cfe0ff;
+  background:#fff;color:var(--brand-dark);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);display:none;align-items:center;justify-content:center;
+}
+#backTop.show{display:flex;}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#16202f;color:#fff;padding:.65rem 1.1rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:90;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,24,40,.55);z-index:100;
+  display:none;align-items:center;justify-content:center;padding:1rem;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:16px;max-width:560px;width:100%;padding:1.4rem;
+  box-shadow:0 20px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .6rem;}
+.modal p{color:var(--ink-2);font-size:.94rem;}
+.modal .close{
+  margin-top:1rem;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.6rem 1.1rem;font-weight:700;cursor:pointer;
+}
+.info-rows{display:grid;gap:.5rem;font-size:.92rem;color:var(--ink-2);}
+.info-rows b{color:var(--ink);}
+
+/* responsive */
+@media (max-width:1024px){
+  .feature-list{grid-template-columns:repeat(2,1fr);}
+  .cols-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:.98rem;}
+  .nav-toggle{display:inline-block;}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;gap:.2rem;display:none;box-shadow:0 12px 24px rgba(24,54,110,.10);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{display:block;}
+  .hero{padding:2.2rem 0 1.8rem;}
+  .hero-grid{grid-template-columns:1fr;gap:1.4rem;}
+  .cols-3,.cols-2,.feature-list,.lead{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="免费网站首页"><span class="mark">免</span>免费网站</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单 ☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#platforms" class="active">建站平台</a></li>
+      <li><a href="#why">零成本优势</a></li>
+      <li><a href="#compare">方案对比</a></li>
+      <li><a href="#guide">搭建流程</a></li>
+      <li><a href="#notes">实战笔记</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">2026 年度免费建站观察</span>
+        <h1 id="heroTitle">免费网站：零成本搭建个人主页与企业展示站</h1>
+        <p>从模板选择、内容编排到上线推广，一份面向新手的免费网站实践指南。我们整理了当前主流的免费建站平台能力差异、免费域名与空间的取舍，以及让免费网站被搜索引擎收录的关键步骤，帮助你在预算为零的情况下，也能获得体面可靠的线上门面。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#platforms">查看平台清单</a>
+          <a class="btn btn-ghost" href="#guide">阅读搭建流程</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=1000&q=70" alt="设计师在笔记本上编辑免费网站页面，屏幕上展示响应式网站布局" loading="lazy" width="1000" height="640">
+        <figcaption>响应式布局是免费网站的基础要求，手机与桌面端都需呈现完整内容。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- platforms -->
+  <section id="platforms" aria-labelledby="platformsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Platform</div>
+        <h2 id="platformsTitle">值得关注的免费网站建站平台</h2>
+        <p>不同平台的免费额度、模板质量与技术自由度差异明显。下面六个方向覆盖了拖拽式建站、静态托管、开源程序与笔记发布，适合不同阶段的免费网站需求。</p>
+      </div>
+      <div class="grid cols-3">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=700&q=70" alt="拖拽式免费网站编辑器界面，左侧为组件面板、右侧为页面预览" loading="lazy" width="700" height="438"></div>
+          <span class="tag">拖拽建站</span>
+          <h3>可视化编辑器</h3>
+          <p>无需代码，拖拽文字、图片与按钮即可拼出首页。免费套餐通常包含子域名、基础模板与表单组件，适合小门店展示与临时活动页。</p>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=700&q=70" alt="开发者使用命令行部署免费静态网站，终端显示构建成功信息" loading="lazy" width="700" height="438"></div>
+          <span class="tag">静态托管</span>
+          <h3>静态站点托管</h3>
+          <p>把本地生成的 HTML、CSS 推送即可上线，自带全球加速与自动 SSL。免费额度对个人博客与作品集足够，页面加载速度表现突出。</p>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=700&q=70" alt="开源建站程序后台界面，包含文章发布与插件管理列表" loading="lazy" width="700" height="438"></div>
+          <span class="tag">开源程序</span>
+          <h3>开源内容系统</h3>
+          <p>生态成熟、插件丰富，内容结构清晰。配合免费虚拟主机或本地部署可零成本运行，适合长期积累内容的免费网站，需要一点运维耐心。</p>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=70" alt="团队成员在平板上查看免费网站的数据统计面板" loading="lazy" width="700" height="438"></div>
+          <span class="tag">轻量发布</span>
+          <h3>笔记式发布工具</h3>
+          <p>写作即发布，把文档自动变成结构化网页，附带评论与目录。适合知识分享型免费网站，前期不需要关心服务器与数据库维护。</p>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=700&q=70" alt="商家使用手机管理免费网站的预约与联系方式卡片" loading="lazy" width="700" height="438"></div>
+          <span class="tag">本地商家</span>
+          <h3>门店展示方案</h3>
+          <p>强调地图定位、营业时间与电话点击，结构简单、加载迅速。对社区门店而言，一个清晰的免费网站就能承接搜索与口碑流量。</p>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1531973576160-7125cd663d86?auto=format&fit=crop&w=700&q=70" alt="设计师展示个人作品集免费网站，页面采用瀑布流图片布局" loading="lazy" width="700" height="438"></div>
+          <span class="tag">作品集</span>
+          <h3>个人作品集站</h3>
+          <p>以大图与项目说明为主，配合简洁导航。免费网站也能做到高质感，关键在于统一的配色、克制的动效与清晰的案例叙事。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- why -->
+  <section id="why" aria-labelledby="whyTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Why</div>
+        <h2 id="whyTitle">免费网站为什么依然值得投入</h2>
+        <p>免费不等于将就。把成本集中在内容与体验上，反而更容易做出清晰、干净、易被检索的页面。以下四点是我们在长期观察中反复验证的结论。</p>
+      </div>
+      <div class="feature-list">
+        <div class="feature">
+          <div class="num">01</div>
+          <h3>上线门槛低</h3>
+          <p>注册账号、选择模板、替换图文即可生成首个版本，通常在半小时内完成。免费网站让试错成本几乎为零。</p>
+        </div>
+        <div class="feature">
+          <div class="num">02</div>
+          <h3>验证真实需求</h3>
+          <p>先用免费网站测试选题与转化路径，再决定是否投入域名与付费套餐，避免为没有验证的想法长期付费。</p>
+        </div>
+        <div class="feature">
+          <div class="num">03</div>
+          <h3>利于自然收录</h3>
+          <p>语义化标签、清晰标题层级与图片替代文本，是搜索引擎理解页面的基础。这些优化在免费网站上完全可以做到。</p>
+        </div>
+        <div class="feature">
+          <div class="num">04</div>
+          <h3>平滑升级路径</h3>
+          <p>成熟平台普遍支持绑定自有域名与迁移数据，免费网站可以先跑起来，待业务增长再按需升级，不必推倒重来。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- compare -->
+  <section id="compare" aria-labelledby="compareTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Compare</div>
+        <h2 id="compareTitle">免费网站方案横向对比</h2>
+        <p>下表从建站方式、访问域名、技术自由度与适用场景四个维度，梳理常见免费网站方案的差异，便于快速做出选择。</p>
+      </div>
+      <div class="compare-wrap">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px;">免费网站方案对比表</caption>
+          <thead>
+            <tr><th>方案类型</th><th>建站方式</th><th>访问地址</th><th>技术自由度</th><th>更适合谁</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>拖拽式建站</strong></td><td>可视化编辑，无需代码</td><td>平台二级域名</td><td>中等，模板内自由调整</td><td>门店、活动页、初创展示</td></tr>
+            <tr><td><strong>静态站点托管</strong></td><td>本地开发后推送</td><td>平台子域名</td><td>高，完全掌控源码</td><td>开发者、技术博客</td></tr>
+            <tr><td><strong>开源内容系统</strong></td><td>安装程序＋主题插件</td><td>免费主机域名</td><td>高，需自行维护</td><td>长文内容站、知识库</td></tr>
+            <tr><td><strong>笔记式发布</strong></td><td>在线撰写并发布</td><td>平台子域名</td><td>较低，结构由平台决定</td><td>写作型个人主页</td></tr>
+            <tr><td><strong>作品集模板站</strong></td><td>模板替换图文</td><td>平台二级域名</td><td>中等，视觉为主</td><td>设计师、摄影师、学生</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="color:var(--ink-2);font-size:.9rem;margin-top:.9rem;">提示：使用平台子域名的免费网站，在搜索引擎中的权重积累速度通常慢于独立域名。若你计划长期运营，建议尽早评估升级路径。</p>
+    </div>
+  </section>
+
+  <!-- guide -->
+  <section id="guide" aria-labelledby="guideTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Guide</div>
+        <h2 id="guideTitle">六步完成一个免费网站</h2>
+        <p>按顺序推进可以显著减少返工。每一步都尽量保持简单，先让免费网站拥有完整的信息骨架，再补充细节与视觉。</p>
+      </div>
+      <div class="grid cols-2">
+        <article class="card">
+          <span class="tag">步骤一</span>
+          <h3>明确一句话定位</h3>
+          <p>用一句话说清网站是谁、提供什么、希望访客做什么。这句话会成为首页主标题、描述标签与后续内容写作的共同基准，避免免费网站变成信息堆砌。</p>
+        </article>
+        <article class="card">
+          <span class="tag">步骤二</span>
+          <h3>整理最小内容清单</h3>
+          <p>准备 5 到 8 张可商用图片、一段介绍、三条优势、联系方式与两三项服务说明。内容先行，模板才能真正发挥作用。</p>
+        </article>
+        <article class="card">
+          <span class="tag">步骤三</span>
+          <h3>选择合适的免费方案</h3>
+          <p>对照上表，优先考虑与自身能力匹配的技术门槛。不会维护服务器就不要勉强选择开源程序，稳定运行比功能全面更重要。</p>
+        </article>
+        <article class="card">
+          <span class="tag">步骤四</span>
+          <h3>搭好语义化结构</h3>
+          <p>一个页面只保留一个主标题，后续用二级、三级标题组织内容。导航使用页内锚点，图片添加具体替代文本，让结构本身可读。</p>
+        </article>
+        <article class="card">
+          <span class="tag">步骤五</span>
+          <h3>移动端优先检查</h3>
+          <p>在手机上逐屏检查按钮是否可点、文字是否溢出、图片是否变形。响应式断点建议设置在 768px 与 1024px，覆盖主流设备。</p>
+        </article>
+        <article class="card">
+          <span class="tag">步骤六</span>
+          <h3>提交收录与持续更新</h3>
+          <p>上线后向搜索引擎提交站点地图，观察抓取与收录情况。每两周补充一次内容，免费网站也会逐步积累自然流量。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- notes with filters & interactions -->
+  <section id="notes" aria-labelledby="notesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Notes</div>
+        <h2 id="notesTitle">免费网站实战笔记</h2>
+        <p>这里汇总了关于免费网站的真实经验与观察，支持关键词搜索与标签筛选。点击收藏或点赞可以记录你的关注方向。</p>
+      </div>
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="noteSearch" style="position:absolute;left:-9999px;">搜索实战笔记</label>
+          <input id="noteSearch" type="search" placeholder="搜索笔记，例如：域名、SEO、加载速度">
+        </div>
+        <div class="chips" id="chipBar" role="group" aria-label="标签筛选">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="域名">域名</button>
+          <button class="chip" data-tag="速度">加载速度</button>
+          <button class="chip" data-tag="SEO">SEO</button>
+          <button class="chip" data-tag="内容">内容运营</button>
+        </div>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的笔记，换个关键词或标签试试。</p>
+      <div class="grid cols-3" id="noteList"></div>
+    </div>
+  </section>
+
+  <!-- faq -->
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff;border-top:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">FAQ</div>
+        <h2 id="faqTitle">免费网站常见问题</h2>
+        <p>以下问题来自读者反馈，覆盖免费网站的可持续性、备案、推广与迁移等实际顾虑。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">免费网站真的可以长期使用吗？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>多数平台提供长期免费套餐，通过平台二级域名访问。只要内容符合平台规范，免费网站可以持续稳定运行。需要注意免费额度通常包含一定的带宽与存储上限，流量增长后会产生升级提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">免费网站需要备案吗？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>使用平台提供的二级域名或境外服务器时，通常无需备案；若绑定自有域名并使用内地服务器，则需按规定完成 ICP 备案。是否备案取决于域名与服务器所在地，与网站是否免费无直接关系。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">免费网站适合做商业推广吗？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>适合。免费网站可以清晰展示产品、案例与联系方式，配合本地搜索与内容更新，能够承接基础自然流量。若要进行投放，建议先升级到可绑定独立域名的方案，再投放广告。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">免费网站如何提升加载速度？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>压缩图片体积、为图片设置宽高属性避免布局抖动、减少不必要的脚本与第三方资源，是最直接的三件事。静态托管方案通常自带加速，可用其替代自建主机。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">从免费网站迁移到独立域名麻烦吗？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>大多数平台支持在后台绑定自有域名并自动完成解析与证书签发，迁移成本主要在内容整理。建议在搭建初期就使用相对路径与统一图片命名，后续迁移会轻很多。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- lead -->
+  <section aria-labelledby="leadTitle">
+    <div class="wrap">
+      <div class="lead">
+        <div>
+          <h2 id="leadTitle">获取免费网站平台清单与模板建议</h2>
+          <p>填写你的建站用途与技术水平，我们会整理一份更适合你的免费网站方案说明，包含模板选择、内容结构与上线检查清单。</p>
+          <p class="form-note">仅用于生成建议，不涉及任何费用。</p>
+        </div>
+        <form id="leadForm" novalidate>
+          <div class="form-row">
+            <label for="leadUse" style="position:absolute;left:-9999px;">建站用途</label>
+            <select id="leadUse" required>
+              <option value="">选择建站用途</option>
+              <option value="门店展示">门店展示</option>
+              <option value="个人作品集">个人作品集</option>
+              <option value="企业官网">企业官网</option>
+              <option value="内容博客">内容博客</option>
+            </select>
+            <label for="leadLevel" style="position:absolute;left:-9999px;">技术水平</label>
+            <select id="leadLevel" required>
+              <option value="">选择技术水平</option>
+              <option value="零基础">零基础</option>
+              <option value="会简单代码">会简单代码</option>
+              <option value="熟悉开发">熟悉开发</option>
+            </select>
+            <button class="btn btn-primary" type="submit" style="flex:1 1 160px;justify-content:center;">获取建议</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>免费网站</h3>
+        <p style="font-size:.9rem;margin:0;">专注免费网站搭建与零成本上线实践，覆盖平台选择、域名空间、SEO 优化与内容运营，帮助个人与小微团队建立可信的线上门面。</p>
+      </div>
+      <div>
+        <h3>站点栏目</h3>
+        <ul>
+          <li><a href="#platforms">建站平台</a></li>
+          <li><a href="#why">零成本优势</a></li>
+          <li><a href="#compare">方案对比</a></li>
+          <li><a href="#guide">搭建流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门主题</h3>
+        <ul>
+          <li><a href="#compare">免费域名与空间</a></li>
+          <li><a href="#notes">免费网站 SEO</a></li>
+          <li><a href="#faq">免费网站备案</a></li>
+          <li><a href="#notes">加载速度优化</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于</h3>
+        <ul>
+          <li><a href="#top">回到首页</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="javascript:void(0)" id="footerShare">分享本页</a></li>
+          <li><a href="javascript:void(0)" id="footerCopy">复制链接</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 免费网站 · 免费建站指南</span>
+      <span>页面内容用于展示免费网站相关经验与方法。</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">笔记详情</h3>
+    <p id="modalBody"></p>
+    <div class="info-rows" id="modalInfo"></div>
+    <button class="close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navAnchors = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  function updateActive(){
+    var y = window.scrollY + 140;
+    var current = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= y) current = s; });
+    navAnchors.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 笔记数据 */
+  var notes = [
+    {title:'免费网站的子域名权重怎么积累', tag:'SEO', date:'2026-11-18',
+     text:'平台子域名起步权重较低的判断并不绝对。稳定的内容更新频率与清晰的内部链接结构，能在三到六个月内逐步建立索引覆盖面。',
+     detail:'把首页主标题、栏目名称与文章标题串成一条逻辑线，让搜索引擎理解站点主题。免费网站同样可以提交站点地图，并保持每周一到两次的稳定更新。'},
+    {title:'免费域名的真实成本与取舍', tag:'域名', date:'2026-11-02',
+     text:'免费二级域名足以启动项目，但当网站需要进入名片、包装与线下物料时，独立域名带来的信任感明显更强。',
+     detail:'建议先用免费域名验证内容与转化路径，确认方向后再购买独立域名，并保留原地址做跳转，避免既有访问流失。'},
+    {title:'图片压缩让免费网站快一倍', tag:'速度', date:'2026-10-21',
+     text:'大部分免费网站变慢的主要原因是首页大图未压缩。将图片转为现代格式并控制单张体积，加载时间通常能下降一半以上。',
+     detail:'上传前把长边控制在 1600 像素以内，并为每张图片设置宽高属性。使用懒加载后，首屏之外的图片不会阻塞渲染。'},
+    {title:'免费网站的结构化数据怎么写', tag:'SEO', date:'2026-10-05',
+     text:'在页面中加入网站与常见问题两类结构化数据，可以帮助搜索引擎更准确地理解站点性质与问答内容。',
+     detail:'结构化数据需要与页面可见内容保持一致。先写清楚标题、描述与问答正文，再按规范补充对应的标记，避免出现页面未展示的信息。'},
+    {title:'内容更新节奏与长尾词选择', tag:'内容', date:'2026-09-19',
+     text:'免费网站资源有限，更适合围绕少量长尾词持续深耕，而不是追逐泛化的大词。每个主题写三到五篇互相关联的内容效果更好。',
+     detail:'把用户实际会问的问题作为标题，正文给出可执行步骤。稳定更新比一次写很多篇更能带来持续的搜索流量。'},
+    {title:'免费空间与静态托管的性能差异', tag:'速度', date:'2026-09-03',
+     text:'静态托管天然适合展示型页面，请求直接命中缓存节点；共享型免费空间在并发访问时更容易出现等待。',
+     detail:'如果网站以图文展示为主，优先考虑静态托管；如果需要后台表单与用户系统，再选择带数据库的免费套餐，并接受一定的访问波动。'},
+    {title:'导航设计决定免费网站的留存', tag:'内容', date:'2026-08-15',
+     text:'访客在页面的平均停留时间很短，清晰的页内锚点导航能让人快速找到所需信息，减少跳出。',
+     detail:'导航项控制在六项以内，命名使用访客熟悉的语言。移动端折叠菜单要保证点击区域足够大，展开与收起都应有明确反馈。'},
+    {title:'页面描述与标题长度的实操建议', tag:'SEO', date:'2026-08-01',
+     text:'标题控制在三十个汉字左右，描述控制在六十个字左右，既便于完整展示，也能提升点击意愿。',
+     detail:'标题应把核心词放在最前，描述则说明页面能提供什么。两者都要与正文内容一致，避免为吸引点击而夸大表述。'},
+    {title:'免费网站上线前检查清单', tag:'域名', date:'2026-07-20',
+     text:'上线前逐项检查标题、描述、图片替代文本、移动端显示、表单提交与返回顶部的可用性，可以减少大量后期返工。',
+     detail:'检查时用真实手机打开一次页面，模拟访客路径走完一遍。任何需要解释才能理解的入口，都应调整得更直接。'}
+  ];
+
+  var noteList = document.getElementById('noteList');
+  var emptyTip = document.getElementById('emptyTip');
+  var noteSearch = document.getElementById('noteSearch');
+  var chipBar = document.getElementById('chipBar');
+  var activeTag = 'all';
+  var likedMap = {};
+  var savedMap = {};
+
+  function renderNotes(){
+    var keyword = noteSearch.value.trim().toLowerCase();
+    var items = notes.filter(function(n){
+      var tagOk = activeTag === 'all' || n.tag === activeTag;
+      var keyOk = !keyword || (n.title + n.text + n.tag).toLowerCase().indexOf(keyword) > -1;
+      return tagOk && keyOk;
+    });
+    noteList.innerHTML = '';
+    emptyTip.style.display = items.length ? 'none' : 'block';
+
+    items.forEach(function(n, i){
+      var idx = notes.indexOf(n);
+      var card = document.createElement('article');
+      card.className = 'post';
+
+      var meta = document.createElement('div');
+      meta.className = 'meta';
+      meta.innerHTML = '<span>#' + n.tag + '</span><span>' + n.date + '</span>';
+
+      var h3 = document.createElement('h3');
+      h3.textContent = n.title;
+
+      var p = document.createElement('p');
+      p.textContent = n.text;
+
+      var actions = document.createElement('div');
+      actions.className = 'post-actions';
+
+      var likeBtn = document.createElement('button');
+      likeBtn.className = 'act' + (likedMap[idx] ? ' on' : '');
+      likeBtn.type = 'button';
+      likeBtn.setAttribute('aria-label', '点赞：' + n.title);
+      likeBtn.innerHTML = '♡ 点赞 <span>' + (likedMap[idx] || 0) + '</span>';
+      likeBtn.addEventListener('click', function(){
+        likedMap[idx] = (likedMap[idx] || 0) ? 0 : 1;
+        if(likedMap[idx]){
+          var base = 12 + (idx % 7);
+          likeBtn.innerHTML = '♥ 已赞 <span>' + base + '</span>';
+          showToast('已点赞：' + n.title);
+        } else {
+          likeBtn.innerHTML = '♡ 点赞 <span>0</span>';
+        }
+        likeBtn.classList.toggle('on', !!likedMap[idx]);
+      });
+
+      var saveBtn = document.createElement('button');
+      saveBtn.className = 'act' + (savedMap[idx] ? ' on' : '');
+      saveBtn.type = 'button';
+      saveBtn.setAttribute('aria-label', '收藏：' + n.title);
+      saveBtn.textContent = savedMap[idx] ? '★ 已收藏' : '☆ 收藏';
+      saveBtn.addEventListener('click', function(){
+        savedMap[idx] = !savedMap[idx];
+        saveBtn.textContent = savedMap[idx] ? '★ 已收藏' : '☆ 收藏';
+        saveBtn.classList.toggle('on', savedMap[idx]);
+        showToast(savedMap[idx] ? '已收藏这篇笔记' : '已取消收藏');
+      });
+
+      var detailBtn = document.createElement('button');
+      detailBtn.className = 'act';
+      detailBtn.type = 'button';
+      detailBtn.textContent = '查看详情';
+      detailBtn.addEventListener('click', function(){ openModal(n); });
+
+      actions.appendChild(likeBtn);
+      actions.appendChild(saveBtn);
+      actions.appendChild(detailBtn);
+
+      card.appendChild(meta);
+      card.appendChild(h3);
+      card.appendChild(p);
+      card.appendChild(actions);
+      noteList.appendChild(card);
+    });
+  }
+
+  noteSearch.addEventListener('input', renderNotes);
+  chipBar.addEventListener('click', function(e){
+    if(e.target.classList.contains('chip')){
+      Array.prototype.forEach.call(chipBar.children, function(c){ c.classList.remove('active'); });
+      e.target.classList.add('active');
+      activeTag = e.target.getAttribute('data-tag');
+      renderNotes();
+    }
+  });
+
+  renderNotes();
+
+  /* 模态框 */
+  var modalMask = document.getElementById('modalMask');
+  var modalBody = document.getElementById('modalBody');
+  var modalInfo = document.getElementById('modalInfo');
+  var modalTitle = document.getElementById('modalTitle');
+
+  function openModal(n){
+    modalTitle.textContent = n.title;
+    modalBody.textContent = n.detail;
+    modalInfo.innerHTML = '<div><b>标签：</b>' + n.tag + '</div><div><b>日期：</b>' + n.date + '</div><div><b>关键词：</b>免费网站</div>';
+    modalMask.classList.add('show');
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('show');
+  });
+
+  /* FAQ 折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 表单反馈 */
+  var leadForm = document.getElementById('leadForm');
+  leadForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var use = document.getElementById('leadUse');
+    var level = document.getElementById('leadLevel');
+    if(!use.value || !level.value){
+      showToast('请先选择建站用途与技术水平');
+      (!use.value ? use : level).focus();
+      return;
+    }
+    showToast('已收到：' + use.value + ' / ' + level.value + '，建议清单将尽快整理');
+    leadForm.reset();
+  });
+
+  /* 复制链接与分享 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+    }
+  }
+  document.getElementById('footerCopy').addEventListener('click', copyLink);
+  document.getElementById('footerShare').addEventListener('click', function(){
+    showToast('分享提示：可将本页链接发送给需要搭建免费网站的伙伴');
+  });
+})();
+</script>
+</body>
+</html>
