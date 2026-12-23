@@ -1,0 +1,927 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>单反拍摄电影级高清_用单反拍电影分镜_单反高清视频技巧</title>
+<meta name="description" content="专注单反拍摄电影级高清影像，分享单反电影机感布光、镜头选择与高清视频后期流程，帮助创作者用单反稳定输出电影级画质。">
+<meta name="keywords" content="单反拍摄电影级高清,单反拍电影,单反高清视频,单反电影感,单反视频拍摄技巧">
+<meta name="author" content="帧语影格">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://demo.example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="单反拍摄电影级高清_用单反拍电影分镜_单反高清视频技巧">
+<meta property="og:description" content="专注单反拍摄电影级高清影像，分享单反电影机感布光、镜头选择与高清视频后期流程。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#12405a;
+  --brand-2:#1d6f8c;
+  --accent:#e08a2e;
+  --accent-2:#c9a227;
+  --ink:#13212b;
+  --ink-soft:#4a5b68;
+  --line:#dbe4ea;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,64,90,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem)}
+h2{font-size:clamp(1.35rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));
+  box-shadow:0 0 0 4px rgba(224,138,46,.18);
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  border:1px solid var(--line);background:var(--card);color:var(--brand);
+  border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;list-style:none;gap:.2rem;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;
+  color:var(--ink-soft);font-size:.95rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:#e6eff4;color:var(--brand)}
+.main-nav a.active{background:var(--brand);color:#fff}
+@media (max-width:920px){
+  .nav-toggle{display:block}
+  .main-nav{
+    flex-basis:100%;max-height:0;overflow:hidden;
+    transition:max-height .32s ease;margin-left:0;
+  }
+  .main-nav.open{max-height:460px}
+  .main-nav ul{flex-direction:column;gap:.15rem;padding:.4rem 0 .6rem;border-top:1px solid var(--line)}
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(120deg,rgba(10,32,47,.92),rgba(18,64,90,.72) 55%,rgba(29,111,140,.60)),
+    url("https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{padding:clamp(3rem,8vw,6.5rem) 0;max-width:52rem}
+.hero .eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.18em;
+  color:#ffd9a8;border:1px solid rgba(255,217,168,.5);
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:1.2rem;
+}
+.hero h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.hero p{color:#e4eef4;font-size:clamp(1rem,1.6vw,1.12rem);max-width:44rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;
+  cursor:pointer;transition:transform .2s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#1a1409;box-shadow:0 8px 22px rgba(224,138,46,.35)}
+.btn-primary:hover{background:#f0a04b;color:#1a1409;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:#fff;color:var(--brand);transform:translateY(-2px)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+  gap:1rem;margin-top:2.6rem;padding-top:1.6rem;
+  border-top:1px solid rgba(255,255,255,.22);
+}
+.hero-stats strong{display:block;font-size:clamp(1.3rem,2.4vw,1.8rem);color:#ffd9a8}
+.hero-stats span{font-size:.86rem;color:#cfe0ea}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.6rem,6vw,4.5rem) 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand-2);background:#e2eff5;padding:.2rem .7rem;border-radius:6px;margin-bottom:.7rem;
+}
+.section-head p{color:var(--ink-soft)}
+.alt{background:#eef4f7}
+
+/* ---------- Grid cards ---------- */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(18,64,90,.05);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#b9d0dc}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#d7e3ea}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.45rem;color:var(--brand)}
+.card-body p{color:var(--ink-soft);font-size:.93rem;margin-bottom:.9rem}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:600;color:var(--brand-2);
+  background:#e6f1f6;padding:.15rem .6rem;border-radius:999px;margin-bottom:.6rem;
+}
+.card-foot{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line)}
+.meta{font-size:.82rem;color:#7b8d99;margin-right:auto}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.28rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.28rem .7rem;font-size:.82rem;cursor:pointer;
+  transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand-2);background:#f2f9fc}
+.icon-btn.liked{background:#fdeee0;border-color:var(--accent);color:#a85f10}
+.icon-btn.saved{background:#e6f1f6;border-color:var(--brand-2);color:var(--brand)}
+
+/* ---------- Filter bar ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.4rem}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;
+  font-size:.9rem;min-width:180px;color:var(--ink);background:#fff;
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(29,111,140,.15)}
+.empty-tip{display:none;color:var(--ink-soft);font-size:.92rem;padding:.8rem 0}
+.empty-tip.show{display:block}
+
+/* ---------- Process ---------- */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:step}
+.step{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.4rem 1.2rem;position:relative;transition:box-shadow .25s,transform .25s;
+}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  display:inline-block;font-size:1.5rem;font-weight:800;color:var(--brand-2);
+  letter-spacing:.02em;margin-bottom:.5rem;
+}
+.step h3{font-size:1.05rem;color:var(--brand)}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* ---------- Table ---------- */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:560px;font-size:.9rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#e8f1f5;color:var(--brand);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#f6fbfd}
+tbody tr:last-child td{border-bottom:none}
+
+/* ---------- FAQ ---------- */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--brand);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f2f8fb}
+.faq-q .sign{font-size:1.2rem;color:var(--accent);transition:transform .25s}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.93rem}
+.faq-a p{padding:0 1.1rem 1rem;margin:0}
+
+/* ---------- About / Feature split ---------- */
+.split{display:grid;gap:2rem;grid-template-columns:1fr;align-items:center}
+@media (min-width:900px){.split{grid-template-columns:1.05fr .95fr}}
+.split-media img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.feature-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.feature-list li{
+  display:flex;gap:.7rem;align-items:flex-start;font-size:.95rem;color:var(--ink-soft);
+}
+.feature-list li::before{
+  content:"";flex:0 0 auto;width:9px;height:9px;margin-top:.55rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+}
+
+/* ---------- Newsletter ---------- */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));
+  color:#fff;border-radius:20px;padding:clamp(2rem,5vw,3rem);
+  display:grid;gap:1.4rem;align-items:center;
+}
+@media (min-width:860px){.cta-band{grid-template-columns:1.4fr 1fr}}
+.cta-band h2{color:#fff;margin-bottom:.4rem}
+.cta-band p{color:#d6e8f1;margin:0}
+.cta-form{display:flex;flex-wrap:wrap;gap:.6rem}
+.cta-form input{
+  flex:1 1 180px;padding:.7rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.14);color:#fff;font-size:.92rem;
+}
+.cta-form input::placeholder{color:#cfe2ec}
+.cta-form input:focus{outline:none;border-color:#ffd9a8;background:rgba(255,255,255,.22)}
+.cta-form button{
+  padding:.7rem 1.5rem;border-radius:999px;border:none;cursor:pointer;font-weight:700;
+  background:var(--accent);color:#1a1409;transition:background .2s,transform .2s;
+}
+.cta-form button:hover{background:#f0a04b;transform:translateY(-2px)}
+.form-note{font-size:.82rem;color:#bed7e3;margin-top:.5rem;flex-basis:100%}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#0d2c3d;color:#b9d1dd;padding:3rem 0 1.6rem;font-size:.92rem}
+.footer-grid{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.site-footer a{color:#b9d1dd}
+.site-footer a:hover{color:#ffd9a8}
+.footer-bottom{
+  margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;color:#8fabb9;
+}
+
+/* ---------- Toast / Back to top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#0d2c3d;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:100;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:90;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(18,64,90,.35);
+  opacity:0;visibility:hidden;transition:all .3s;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"帧语影格",
+  "url":"https://demo.example.com/",
+  "description":"专注单反拍摄电影级高清影像创作的品牌官网，提供布光方案、镜头搭配、后期调色与学员作品案例。",
+  "logo":"https://demo.example.com/logo.png",
+  "areaServed":"CN",
+  "contactPoint":{"@type":"ContactPoint","contactType":"customer service","email":"hello@demo.example.com"},
+  "sameAs":["https://weibo.com/","https://www.bilibili.com/"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>单反拍摄电影级高清</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#hero" class="active">首页</a></li>
+        <li><a href="#solutions">拍摄方案</a></li>
+        <li><a href="#cases">作品案例</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#gear">器材搭配</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="hero">
+    <div class="wrap hero-inner">
+      <span class="eyebrow">SINCE 2016 · 影像创作品牌</span>
+      <h1>单反拍摄电影级高清，把每一帧都拍成值得回放的画面</h1>
+      <p>我们相信，无需庞大的摄制团队，也无需昂贵的电影机，单反同样可以完成电影级高清叙事的完整链路。从镜头语言、现场布光到后期调色与输出规范，帧语影格长期记录单反拍摄电影级高清的实践方法，让独立创作者在有限预算下，稳定获得有质感的影像表达。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#cases">查看作品案例</a>
+        <a class="btn btn-ghost" href="#solutions">了解拍摄方案</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>9 年</strong><span>单反影像实战积累</span></div>
+        <div><strong>320+</strong><span>交付短片与广告片</span></div>
+        <div><strong>4K/60p</strong><span>常用高清输出规格</span></div>
+        <div><strong>120+</strong><span>合作品牌与创作者</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="solutions">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">拍摄方案</span>
+        <h2>围绕单反拍摄电影级高清，我们准备了六套成熟方案</h2>
+        <p>不同题材对画面气质的要求差别很大。我们把单反拍摄电影级高清拆解成可执行的方案模板，覆盖布光比例、镜头焦段、机身设置与后期方向，你可以直接按需取用，也可以在此基础上调整。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=70" alt="单反相机搭配定焦镜头拍摄人像特写场景" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="tag">叙事短片</span>
+            <h3>45mm 定焦的克制叙事</h3>
+            <p>接近人眼透视的 45mm 定焦是单反拍摄电影级高清的稳妥起点。配合 f/2.8 光圈与浅景深，人物从环境中自然分离，画面呼吸感强，适合对白密集、情绪内敛的剧情段落。</p>
+            <div class="card-foot">
+              <span class="meta">阅读约 6 分钟</span>
+              <button class="icon-btn like-btn" data-count="128" aria-pressed="false">♡ <span>128</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" alt="单反相机手持拍摄城市夜景高光画面" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="tag">城市夜景</span>
+            <h3>低照度下的高宽容度调度</h3>
+            <p>夜景最能检验单反的高清实力。通过控制点光源数量、压低高光溢出，并用中灰曝光基准保证暗部细节，单反拍摄电影级高清同样能保留霓虹层次，避免噪点吞掉质感。</p>
+            <div class="card-foot">
+              <span class="meta">阅读约 7 分钟</span>
+              <button class="icon-btn like-btn" data-count="96" aria-pressed="false">♡ <span>96</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524253482453-3fed8d2fe12b?auto=format&fit=crop&w=800&q=70" alt="单反相机在室内柔光环境下的产品拍摄布置" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="tag">产品广告</span>
+            <h3>小空间柔光与滑轨运动</h3>
+            <p>产品片的质感来自光比控制。用单反配合微距镜头与低速滑轨，靠可控的柔光箱和反光板塑造轮廓，再以 4K 采样为后期推拉留出余量，画面干净利落。</p>
+            <div class="card-foot">
+              <span class="meta">阅读约 5 分钟</span>
+              <button class="icon-btn like-btn" data-count="74" aria-pressed="false">♡ <span>74</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="单反相机拍摄户外自然光人物纪录镜头" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="tag">纪录片</span>
+            <h3>自然光下的跟拍节奏</h3>
+            <p>纪录片不容许反复重来。单反机身轻便、开机迅速，适合边走边拍。以顺光为主、逆光为辅，配合减光镜控制曝光，单反拍摄电影级高清也能保留现场的真实温度。</p>
+            <div class="card-foot">
+              <span class="meta">阅读约 6 分钟</span>
+              <button class="icon-btn like-btn" data-count="63" aria-pressed="false">♡ <span>63</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500634245200-e5245c7574ef?auto=format&fit=crop&w=800&q=70" alt="单反相机搭配稳定器拍摄运动镜头" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="tag">运动镜头</span>
+            <h3>稳定器与高帧率的配合</h3>
+            <p>流畅的运动是电影感的来源之一。把单反安装到稳定器上，用 60p 记录、25p 输出，可得到顺滑的慢动作。注意平衡调校与步态配合，避免高频抖动破坏高清画质。</p>
+            <div class="card-foot">
+              <span class="meta">阅读约 5 分钟</span>
+              <button class="icon-btn like-btn" data-count="58" aria-pressed="false">♡ <span>58</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1533929736458-ca588d08c8be?auto=format&fit=crop&w=800&q=70" alt="单反相机在桌面剪辑环境下的调色工作场景" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="tag">后期调色</span>
+            <h3>从 Log 到成片的色彩路径</h3>
+            <p>前期用中性风格记录素材，后期按一级校色、二级分离、风格化三层推进。单反拍摄电影级高清的关键，不在滤镜数量，而在肤色统一与高光柔和，让画面耐看。</p>
+            <div class="card-foot">
+              <span class="meta">阅读约 8 分钟</span>
+              <button class="icon-btn like-btn" data-count="105" aria-pressed="false">♡ <span>105</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">作品案例</span>
+        <h2>真实拍摄现场的记录与复盘</h2>
+        <p>下面这些项目全部由单反完成主要拍摄环节，从筹备到成片均有完整记录。你可以按题材筛选，也可以直接搜索关键词，快速找到与你的项目相近的参考。</p>
+      </div>
+      <div class="filter-bar">
+        <div class="chips" id="chips" role="group" aria-label="案例类别筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="剧情">剧情</button>
+          <button class="chip" data-filter="广告">广告</button>
+          <button class="chip" data-filter="纪录片">纪录片</button>
+          <button class="chip" data-filter="教学">教学</button>
+        </div>
+        <div class="search-box">
+          <label for="caseSearch" style="font-size:.86rem;color:#4a5b68">搜索</label>
+          <input id="caseSearch" type="search" placeholder="如：夜景 / 定焦 / 调色">
+        </div>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的案例，试试更换关键词或选择「全部」。</p>
+      <div class="grid grid-2" id="caseGrid">
+        <article class="card case-item" data-cat="剧情" data-key="短片 情绪 定焦 夜景">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="单反拍摄的电影感短片夜色街道人物背影" loading="lazy" width="900" height="560">
+          </div>
+          <div class="card-body">
+            <span class="tag">剧情 · 短片</span>
+            <h3>《末班电车站》——夜雨中的人物独白</h3>
+            <p>全片以单反搭配 35mm 定焦完成，雨夜段落把感光度控制在 800 以内，靠实景灯牌提供主光，暗部以微弱补光保留细节。成片在 4K 时间线中做了轻微的胶片颗粒叠加，让单反拍摄电影级高清的画面更有呼吸感。</p>
+            <div class="card-foot">
+              <span class="meta">2026 年 8 月 · 时长 12 分钟</span>
+              <button class="icon-btn like-btn" data-count="214" aria-pressed="false">♡ <span>214</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card case-item" data-cat="广告" data-key="产品 桌面 柔光 滑轨">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=70" alt="单反拍摄桌面产品细节的柔光特写画面" loading="lazy" width="900" height="560">
+          </div>
+          <div class="card-body">
+            <span class="tag">广告 · 产品</span>
+            <h3>茶饮品牌 30 秒桌面特写</h3>
+            <p>12 平方米的桌面棚，两盏柔光箱加一块银反，单反固定在滑轨上完成七次匀速推进。为了得到清晰的高光过渡，拍摄时关闭机内锐化，把细节留到后期处理，最终交付 4K 母版与竖屏裁切版。</p>
+            <div class="card-foot">
+              <span class="meta">2026 年 5 月 · 时长 30 秒</span>
+              <button class="icon-btn like-btn" data-count="167" aria-pressed="false">♡ <span>167</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card case-item" data-cat="纪录片" data-key="高原 旅行 自然光 跟拍">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=70" alt="单反在高原自然光下跟拍行进人物的纪实镜头" loading="lazy" width="900" height="560">
+          </div>
+          <div class="card-body">
+            <span class="tag">纪录片 · 旅行</span>
+            <h3>《向山而行》高原徒步纪实</h3>
+            <p>全程单人团队，一台单反加两支镜头。高原强光下使用可变减光镜压曝光，正午段落刻意保留硬光质感，日落段落改用反光板柔化面部。素材以双卡同步备份，回程后统一按电影级高清标准调色。</p>
+            <div class="card-foot">
+              <span class="meta">2026 年 10 月 · 时长 26 分钟</span>
+              <button class="icon-btn like-btn" data-count="143" aria-pressed="false">♡ <span>143</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card case-item" data-cat="教学" data-key="课程 布光 调色 网格">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="单反拍摄教学现场的灯光与构图演示场景" loading="lazy" width="900" height="560">
+          </div>
+          <div class="card-body">
+            <span class="tag">教学 · 课程</span>
+            <h3>零基础单反电影感布光训练营</h3>
+            <p>课程把单反拍摄电影级高清拆成十二个可复现的实验：三点布光、光比测量、镜像反射、色温混合等。每节课都给出一组参数与一张参考图，学员用同一台单反即可对照完成，避免只停留在理论。</p>
+            <div class="card-foot">
+              <span class="meta">2026 年 3 月 · 共 12 讲</span>
+              <button class="icon-btn like-btn" data-count="188" aria-pressed="false">♡ <span>188</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">制作流程</span>
+        <h2>一套可复用的五步工作流</h2>
+        <p>好的画面很少来自临场灵感，更多来自稳定的流程。以下五个阶段是我们交付单反拍摄电影级高清项目时的常规节奏，也适合个人创作者作为检查清单使用。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>前期策划与分镜</h3>
+          <p>明确叙事母题与画面情绪，把关键镜头拆成景别、焦段、运动方式三列清单，提前预演轴线与转场逻辑。</p>
+        </div>
+        <div class="step">
+          <h3>场景勘景与光位</h3>
+          <p>在实景中记录窗户朝向、可用电源与反光面，画出光位草图，判断是否需要减光镜或柔光附件。</p>
+        </div>
+        <div class="step">
+          <h3>机身参数设定</h3>
+          <p>统一分辨率与帧率、关掉自动增益、设置中性风格与斑马纹提示，确保同一场戏内曝光基准一致。</p>
+        </div>
+        <div class="step">
+          <h3>现场拍摄与备份</h3>
+          <p>每条镜头记录好场记信息，双卡录制并在收工前完成一次完整拷贝，避免后期素材缺失。</p>
+        </div>
+        <div class="step">
+          <h3>后期流程与输出</h3>
+          <p>按校正、分离、风格三层调色推进，最后统一做肤色调校、暗角控制和锐度收敛，再导出高清成片。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gear" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">器材搭配</span>
+        <h2>单反拍摄电影级高清的常用组合参考</h2>
+        <p>器材没有绝对答案，关键是让每一项选择服务于画面需求。下表整理了不同预算与题材下的常见搭配，以及各自需要注意的限制条件。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px">单反拍摄电影级高清器材搭配参考表</caption>
+          <thead>
+            <tr>
+              <th>组合方向</th>
+              <th>镜头建议</th>
+              <th>常见配置</th>
+              <th>适用场景</th>
+              <th>注意事项</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>入门轻量组</td>
+              <td>35mm f/1.8 定焦</td>
+              <td>1080p / 25p，手动曝光</td>
+              <td>人文纪录、访谈</td>
+              <td>避免机内锐度过高</td>
+            </tr>
+            <tr>
+              <td>均衡叙事组</td>
+              <td>45mm + 85mm 定焦</td>
+              <td>4K / 25p，中性风格</td>
+              <td>剧情短片、人物特写</td>
+              <td>保持肤色基准一致</td>
+            </tr>
+            <tr>
+              <td>运动流畅组</td>
+              <td>24mm 广角定焦</td>
+              <td>1080p / 60p 输出 25p</td>
+              <td>稳定器跟拍、旅拍</td>
+              <td>慢动作需 1/120 快门</td>
+            </tr>
+            <tr>
+              <td>夜景高质组</td>
+              <td>35mm f/1.4</td>
+              <td>4K / 25p，ISO 上限 1600</td>
+              <td>城市夜景、舞台</td>
+              <td>补光需统一色温</td>
+            </tr>
+            <tr>
+              <td>细节产品组</td>
+              <td>60mm 微距</td>
+              <td>4K / 30p，滑轨推进</td>
+              <td>桌面产品、材质展示</td>
+              <td>控制高光不溢出</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="section-head" style="margin-bottom:1rem">
+            <span class="kicker">方法解析</span>
+            <h2>为什么单反依然能拍出电影级高清</h2>
+          </div>
+          <p>电影感的来源从来不是设备清单，而是光的层次、镜头的克制与叙事的连贯。单反机身虽然体积小，但画幅足够大、可更换镜头体系成熟，配合外部灯光与稳定的拍摄流程，完全能够支撑电影级高清的成片标准。</p>
+          <p>在实际项目中，单反拍摄电影级高清的优势体现在三个方面：一是镜头选择灵活，定焦焦段的组合可以覆盖特写到环境的全部需求；二是重量轻，转场与手持拍摄的时间成本低；三是画面缺陷可控，通过关闭机内锐化、统一色温与规范曝光，能够把后期空间留给创作者。</p>
+          <ul class="feature-list">
+            <li>大画幅传感器带来自然的景深过渡，人物与背景分离不显生硬。</li>
+            <li>可换镜头体系让焦段语言保持统一，避免画面风格跳脱。</li>
+            <li>轻量机身适合长时段手持与稳定器运镜，提高现场拍摄效率。</li>
+            <li>配合外置监看、减光镜与柔光附件，画面可控性进一步提升。</li>
+            <li>统一曝光与色温基准后，多机位素材后期匹配成本明显降低。</li>
+          </ul>
+        </div>
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1519638831568-d9897f54ed69?auto=format&fit=crop&w=900&q=70" alt="单反相机配合外接监视器在拍摄现场进行画面检查" loading="lazy" width="900" height="620">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">创作点评</span>
+        <h2>近期值得关注的实践与资讯</h2>
+        <p>影像工具的更新速度很快，但真正决定画面质量的仍然是基本功。以下是我们近期整理的行业观察与实践笔记，供你在筹备下一个项目时参考。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">观察</span>
+            <h3>高帧率不是万能解</h3>
+            <p>慢动作会削弱动作的节奏感，也会让穿帮更明显。建议只在情绪节点使用 60p 记录，日常段落保持 25p，让单反拍摄电影级高清的画面节奏更有层次。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">笔记</span>
+            <h3>斑马纹与中灰曝光</h3>
+            <p>拍摄前用斑马纹锁定人物面部亮度，再以中灰为基准微调，可显著减少后期提亮带来的噪点，让暗部细节在高清输出时仍然干净。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">资讯</span>
+            <h3>短剧项目的时间账</h3>
+            <p>小体量项目更需要精确的镜头清单。把每个镜头的焦段、光位与时长提前写清，单反拍摄电影级高清的现场效率可以提升三成以上。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于单反拍摄电影级高通常见疑问</h2>
+        <p>以下问题来自我们的线下工作坊与线上咨询，覆盖曝光、色彩、声音与交付等环节，点击即可展开查看解答。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">单反拍视频会不会过热，长时间记录要注意什么？<span class="sign">+</span></button>
+          <div class="faq-a"><p>连续记录时优先选用 1080p 或较低的码率档位，并留出机身散热空间；开机后先试录几分钟确认温度趋势，室外高温场景避免阳光直射机身，可显著降低过热风险。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">单反需要外接录机吗，机内记录够用吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>如果项目规模不大，机内 4K 或高码率 1080p 已能满足多数交付。外接录机的意义在于更长的记录时间与更高的编码质量，可在预算允许时作为补充。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何让单反拍摄电影级高清的画面避免数码味？<span class="sign">+</span></button>
+          <div class="faq-a"><p>关闭机内锐化与过度降噪，保持中性风格记录，后期再做适度的对比与肤色修复；同时用柔光附件降低高光的生硬感，画面会自然柔和很多。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">视频的色彩需要和照片保持一致吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>建议建立统一的色彩基准。调色时先固定白平衡与肤色参考，再调整环境色，这样同一场景中的照片与视频素材在视觉上能保持连贯。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">单反收音需要注意哪些细节？<span class="sign">+</span></button>
+          <div class="faq-a"><p>机内麦克风只适合参考音。正式拍摄建议外接指向性麦克风或领夹麦，抬高手动增益并关闭自动电平，同时拍一条环境底噪作为后期降噪素材。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">交付时采用什么格式与码率？<span class="sign">+</span></button>
+          <div class="faq-a"><p>通用做法是平台版导出 H.264 MP4，母版保留较高码率文件。若客户需要二次剪辑，可同时保留拍摄原素材与工程文件，避免后期返工时缺少余量。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把你的拍摄想法交给我们</h2>
+          <p>无论你正在筹备一支短片、一个产品广告，还是想把单反拍摄电影级高清的方法系统学会，都可以留下联系方式。我们会结合项目体量与周期，给出可落地的拍摄建议与报价范围。</p>
+        </div>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <label for="email" style="position:absolute;left:-9999px">邮箱</label>
+          <input id="email" type="email" placeholder="请输入你的邮箱" required>
+          <button type="submit">预约沟通</button>
+          <p class="form-note" id="formNote">提交后我们会通过邮箱回信，提供免费拍摄咨询与器材建议。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>单反拍摄电影级高清</h3>
+        <p>帧语影格是专注单反影像创作的品牌，长期研究单反拍摄电影级高清的镜头语言、布光方法与后期调色流程，帮助独立创作者用可控预算完成有质感的影像表达。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#hero">首页</a></li>
+          <li><a href="#solutions">拍摄方案</a></li>
+          <li><a href="#cases">作品案例</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#gear">器材搭配</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>实用内容</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系合作</a></li>
+          <li><a href="#cases">夜景拍摄案例</a></li>
+          <li><a href="#gear">定焦镜头搭配</a></li>
+          <li><a href="#solutions">后期调色路径</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>邮箱：hello@demo.example.com</li>
+          <li>工作时间：周一至周六 10:00–19:00</li>
+          <li>服务区域：全国范围远程咨询</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 帧语影格 · 单反拍摄电影级高清品牌官网</span>
+      <span>本页内容为影像创作经验分享，实际拍摄以现场条件为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'关闭 ✕':'菜单 ☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.matchMedia('(max-width:920px)').matches){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='菜单 ☰';
+      }
+    });
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  if('IntersectionObserver' in window && sections.length){
+    var obs=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active',a.getAttribute('href')==='#'+en.target.id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){obs.observe(s);});
+  }
+
+  /* 点赞 */
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.like-btn');
+    if(!btn) return;
+    var span=btn.querySelector('span');
+    var liked=btn.classList.toggle('liked');
+    var n=parseInt(btn.getAttribute('data-count'),10)||0;
+    n=liked?n+1:n-1;
+    btn.setAttribute('data-count',n);
+    span.textContent=n;
+    btn.setAttribute('aria-pressed',liked?'true':'false');
+    btn.firstChild.textContent=liked?'♥ ':'♡ ';
+  });
+
+  /* 收藏 */
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.save-btn');
+    if(!btn) return;
+    var saved=btn.classList.toggle('saved');
+    btn.setAttribute('aria-pressed',saved?'true':'false');
+    btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+    toast(saved?'已加入收藏列表':'已取消收藏');
+  });
+
+  /* 案例筛选 + 搜索 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var items=Array.prototype.slice.call(document.querySelectorAll('.case-item'));
+  var searchInput=document.getElementById('caseSearch');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    items.forEach(function(it){
+      var catOk=currentFilter==='all'||it.getAttribute('data-cat')===currentFilter;
+      var text=(it.getAttribute('data-key')+' '+it.textContent).toLowerCase();
+      var qOk=!q||text.indexOf(q)>-1;
+      var show=catOk&&qOk;
+      it.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show',visible===0);
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      currentFilter=c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();applyFilter();}});
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?(a.scrollHeight+'px'):'0px';
+    });
+  });
+
+  /* 订阅表单 */
+  var form=document.getElementById('ctaForm');
+  var email=document.getElementById('email');
+  var note=document.getElementById('formNote');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=(email.value||'').trim();
+    var ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      note.textContent='邮箱格式似乎不正确，请检查后再提交。';
+      note.style.color='#ffd0a8';
+      email.focus();
+      return;
+    }
+    note.textContent='已收到你的预约信息，我们会尽快通过邮箱与你联系。';
+    note.style.color='#c9f0d8';
+    form.reset();
+    toast('预约信息已提交');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
